@@ -6,6 +6,12 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    reports: 'レポート',
+    mainNavigation: 'メインナビゲーション',
+    collapseSidebar: 'サイドバーを折りたたむ',
+    expandSidebar: 'サイドバーを展開',
+    switchToDark: 'ダークテーマに切り替え',
+    switchToLight: 'ライトテーマに切り替え',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },

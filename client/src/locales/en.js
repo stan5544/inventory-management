@@ -6,6 +6,12 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    reports: 'Reports',
+    mainNavigation: 'Main navigation',
+    collapseSidebar: 'Collapse sidebar',
+    expandSidebar: 'Expand sidebar',
+    switchToDark: 'Switch to dark theme',
+    switchToLight: 'Switch to light theme',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
